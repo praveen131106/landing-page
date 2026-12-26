@@ -11,9 +11,12 @@ This landing page features a chakra-themed design with a modern UI, interactive 
 - HTML5
 - CSS3
 - Responsive Design (Media Queries)
-- GitHub Pages for Hosting
 
 ---
+
+## ▶️ Run
+
+Open `index.html` in any browser. No build step.
 
 ## ✨ Features
 
